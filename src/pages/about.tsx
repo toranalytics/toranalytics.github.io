@@ -28,7 +28,7 @@ const About: React.FC<AboutProps> = ({ location, data }) => {
 
   return (
     <Layout location={location}>
-      <Seo title='toranalytics | About' />
+      <Seo title='toranalytics | About' path='/about/' />
       <MainBanner author={author} />
       <Bio bio={author.bio} />
 
