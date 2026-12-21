@@ -14,6 +14,13 @@ for (const url of textSitemap) {
   const file = path.join(decodeURIComponent(new URL(url).pathname), 'index.html');
   assert(!read(file).includes('\0'), `NUL in generated HTML: ${file}`);
 }
+// Each page must keep its own head; concurrent SSR once mixed Helmet output between pages.
+for (const [, loc] of urls.matchAll(/<loc>([^<]+)<\/loc>/g)) {
+  const html = read(path.join(decodeURIComponent(new URL(loc).pathname), 'index.html'));
+  const canonical = html.match(/<link\b(?=[^>]*rel=["']canonical["'])(?=[^>]*href=["']([^"']+)["'])[^>]*>/i);
+  assert(canonical && canonical[1] === loc, `page head missing or from another page: ${loc}`);
+  assert.match(html, /<title\b[^>]*>[^<]+<\/title>/i, `missing title: ${loc}`);
+}
 // First-party URLs in llms.txt must refer to actual built pages.
 // This does not verify external links, indexing or AI citations.
 const llms = read('llms.txt');
