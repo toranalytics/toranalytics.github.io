@@ -85,6 +85,7 @@ export type Frontmatter = {
   category: string;
   tags: string | null;
   description?: string | null;
+  cover?: string | null;
   dateISO?: string | null;
   lang?: string | null;
   translationKey?: string | null;

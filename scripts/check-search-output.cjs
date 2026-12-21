@@ -10,6 +10,10 @@ const index = read('sitemap/sitemap-index.xml');
 const urls = read('sitemap/sitemap-0.xml');
 const feed = read('rss.xml');
 const textSitemap = read('sitemap.txt').trim().split(/\r?\n/);
+for (const url of textSitemap) {
+  const file = path.join(decodeURIComponent(new URL(url).pathname), 'index.html');
+  assert(!read(file).includes('\0'), `NUL in generated HTML: ${file}`);
+}
 // First-party URLs in llms.txt must refer to actual built pages.
 // This does not verify external links, indexing or AI citations.
 const llms = read('llms.txt');

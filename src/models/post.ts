@@ -15,6 +15,7 @@ export default class PostClass {
   categoryTitle;
   tags;
   description;
+  cover;
   dateISO;
   lang: Lang;
   translationKey;
@@ -33,6 +34,7 @@ export default class PostClass {
     this.author = author;
     this.date = date;
     this.description = description ?? '';
+    this.cover = frontmatter.cover;
     this.dateISO = dateISO ?? '';
     this.lang = langOf(lang, /[가-힣]/.test(title) ? 'ko' : 'en');
     this.translationKey = translationKey ?? slug;

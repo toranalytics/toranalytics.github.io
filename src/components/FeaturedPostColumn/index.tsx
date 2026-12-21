@@ -7,14 +7,15 @@ type FeaturedPostColumnProps = {
   title: string;
   posts: PostClass[];
   fill?: boolean;
+  showDescription?: boolean;
 };
 
-const FeaturedPostColumn: React.FC<FeaturedPostColumnProps> = ({ title, posts, fill = true }) => {
+const FeaturedPostColumn: React.FC<FeaturedPostColumnProps> = ({ title, posts, fill = true, showDescription }) => {
   return (
     <S.Wrapper>
       <S.Title fill={fill ? 'true' : 'false'}>{title}</S.Title>
-      {posts.map((post, index) => (
-        <FeaturedPostCard key={index} post={post} />
+      {posts.map((post) => (
+        <FeaturedPostCard key={post.id} post={post} showDescription={showDescription} />
       ))}
     </S.Wrapper>
   );

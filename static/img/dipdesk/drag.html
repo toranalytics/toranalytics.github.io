@@ -1,0 +1,60 @@
+<!doctype html>
+<!-- 레퍼런스: Dipdesk mac/Sources/Duo/StoreInput.swift ClickAssist, SelfTest.swift -->
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>누른 자리로 돌아올 때 · Dipdesk</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; padding: 16px; color: #202d58; background: #fff3e1; font: 15px/1.55 system-ui,sans-serif; word-break: keep-all }
+  header, footer { display: flex; align-items: center; justify-content: space-between; gap: 8px }
+  header { font-size: 14px; max-width: 300px; margin: auto; justify-content: space-around }
+  svg { display: block; width: 100%; height: 134px; margin: 4px 0 }
+  p { margin: 4px 0; min-height: 58px }
+  button { background: #243161; color: white; padding: 10px 14px; min-height: 44px; border: none; font: inherit; cursor: pointer; border-radius: 6px }
+  button:first-child { background: transparent; color: inherit; padding: 6px; text-decoration: underline }
+  button:focus-visible { outline: 3px solid #08748c; outline-offset: 2px }
+  @media(max-width: 330px) { body { padding: 10px; font-size: 14px } header { font-size: 12px } }
+</style>
+<header><b>① 매번 거리 확인</b><b>② 드래그 시작 전만</b></header>
+<svg viewBox="0 0 300 134" aria-hidden="true">
+  <g id="plot">
+    <circle cx="74" cy="62" r="48" fill="#d7effc" stroke="#22758d" stroke-dasharray="3 3"/>
+    <path d="M14 62h120M74 2v120" fill="none" stroke="#8796a8"/>
+    <text x="18" y="130" fill="currentColor" font-size="12">반지름 4포인트</text>
+  </g>
+  <use href="#plot" x="152"/>
+  <circle id="always" cx="74" cy="62" r="7" fill="#c63c18"/>
+  <circle id="once" cx="226" cy="62" r="7" fill="#243161"/>
+</svg>
+<p aria-live="polite"></p>
+<footer><button type="button" id="reset">처음부터</button><button type="button" id="next"></button></footer>
+<script>
+  const steps = [
+    [0, 0, '가운데에서 마우스 버튼을 눌렀다. 점은 PC에 보낸 마지막 위치다.', '오른쪽으로 4'],
+    [4, 0, '경계에 닿았다. 두 경우 모두 PC의 포인터는 그대로다.', '가로 3, 세로 4로'],
+    [3, 4, '처음 누른 곳과의 거리는 5다. 두 점이 모두 원 밖으로 나왔다.', '가로 1, 세로 1로'],
+    [1, 1, '원 안으로 돌아왔다. 왼쪽은 바깥에 남았고, 오른쪽만 따라왔다.', '다시 해 보기']
+  ]
+  const next = document.querySelector('#next')
+  let step = 0
+  let dragging = false
+  function draw() {
+    const [x, y, text, label] = steps[step]
+    const outside = Math.hypot(x, y) > 4
+    dragging = step > 0 && (dragging || outside)
+    for (const [id, origin] of [['always', 74], ['once', 226]]) {
+      if (step && !(id === 'once' ? dragging : outside)) continue
+      const dot = document.getElementById(id)
+      dot.setAttribute('cx', origin + 12 * x)
+      dot.setAttribute('cy', 62 + 12 * y)
+    }
+    document.querySelector('p').textContent = text
+    next.textContent = label
+  }
+  next.onclick = () => { step = (step + 1) % steps.length; draw() }
+  document.querySelector('#reset').onclick = () => { step = 0; draw() }
+  draw()
+</script>
+</html>

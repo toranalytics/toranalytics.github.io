@@ -44,7 +44,7 @@ const Image = ({ src, ...rest }: React.ImgHTMLAttributes<HTMLImageElement>) => {
     return <img src={publicURL} alt={publicURL} {...rest} />;
   }
 
-  return <GatsbyImage image={childImageSharp.gatsbyImageData} alt={publicURL} />;
+  return <GatsbyImage image={childImageSharp.gatsbyImageData} alt={rest.alt ?? publicURL} />;
 };
 
 export default Image;

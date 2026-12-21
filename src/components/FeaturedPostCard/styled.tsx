@@ -18,8 +18,8 @@ export const PostCard = styled(Link)`
   border-radius: 10px;
   cursor: pointer;
   gap: 15px;
-  align-items: center;
-  padding-right: 15px;
+  padding: 6px 10px;
+  align-items: baseline;
 
   &:hover {
     background-color: ${({ theme }) => theme.color.gray10};
@@ -30,6 +30,8 @@ export const PostCard = styled(Link)`
 
   @media ${MOBILE_MEDIA_QUERY} {
     min-height: 50px;
+    flex-wrap: wrap;
+    row-gap: 6px;
     &:active {
       background-color: ${({ theme }) => theme.color.gray10};
     }
@@ -57,31 +59,56 @@ export const Emoji = styled.div`
   }
 `;
 
-export const Title = styled.div`
-  font-size: 18px;
-  word-break: break-all;
-  line-height: 120%;
+export const Copy = styled.div`
+  flex: 1;
+  min-width: 0;
+  word-break: keep-all;
 
   @media ${MOBILE_MEDIA_QUERY} {
-    font-size: 15px;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    display: -webkit-box;
-    word-break: break-word;
-    line-height: 120%;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
+    flex-basis: 100%;
   }
+`;
+
+export const Cover = styled.img`
+  float: left;
+  width: 32%;
+  margin: 0 20px 8px 0;
+  height: auto;
+
+  @media ${MOBILE_MEDIA_QUERY} {
+    float: none;
+    width: 100%;
+    margin: 0 0 14px;
+  }
+`;
+
+export const Title = styled.div`
+  font-size: 18px;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+
+  @media ${MOBILE_MEDIA_QUERY} {
+    font-size: 16px;
+  }
+`;
+
+export const Description = styled.p`
+  margin: 6px 0 0;
+  font-size: 15px;
+  font-family: GmarketSansLight;
+  line-height: 1.7;
+  color: ${({ theme }) => theme.color.black60};
+  overflow-wrap: anywhere;
 `;
 
 export const Date = styled.div`
   font-size: 13px;
-  color: ${({ theme }) => theme.color.gray60};
+  color: ${({ theme }) => theme.color.black60};
   font-family: GmarketSansLight;
-  margin-top: 3px;
+  margin-left: auto;
+  white-space: nowrap;
 
   @media ${MOBILE_MEDIA_QUERY} {
-    font-size: 10px;
-    margin-left: auto;
+    font-size: 12px;
   }
 `;

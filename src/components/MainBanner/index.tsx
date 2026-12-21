@@ -17,19 +17,11 @@ const MainBanner: React.FC<MainBannerProps> = ({ author }) => {
   return (
     <S.Wrapper>
       <S.IntroWrapper>
-        <S.Title>
-          안녕하세요!
-          <br />
-          기획, 소재 제작, 세팅, 분석을
-          <br />
-          혼자 하고 운영 시스템까지
-          <br />
-          <strong>자동화하는</strong> 마케팅 엔지니어
-          <br />
-          <strong>{name}</strong>
-          입니다.
-        </S.Title>
-        <Image alt='thumbnail' src='thumbnail.png' />
+        <div>
+          <S.Title>마케팅 엔지니어 <strong>{name}</strong></S.Title>
+          <S.Lead>광고 기획부터 소재 제작, 집행, 분석까지 혼자 맡습니다. 반복되는 일을 자동화하면서 발견한 오류와 확인 방법을 씁니다.</S.Lead>
+        </div>
+        <Image alt='' src='thumbnail.png' />
         <S.SocialWrapper>
           {Object.keys(social).map(
             (link, index) =>

@@ -38,18 +38,18 @@ const Home: React.FC<HomeProps> = ({ location, data }) => {
     <Layout location={location}>
       <Seo title='toranalytics · 마케팅 엔지니어' path='/' />
       <MainBanner author={author} />
-      <Scope />
-      <Built />
-      <nav aria-label='Languages' style={{ margin: '0 0 24px', fontSize: 14, display: 'flex', gap: 14, flexWrap: 'wrap' }}>
-        <span style={{ opacity: 0.7 }}>Languages:</span>
+      <FeaturedPostColumn title='최근 글' posts={recentPosts} fill={false} showDescription />
+      <nav aria-label='언어별 전체 글' style={{ margin: '0 0 48px', fontSize: 15, display: 'flex', gap: 14, flexWrap: 'wrap' }}>
+        <span>전체 글</span>
         {LANGS.map((lang) => (
-          <Link key={lang} to={`/${lang}/posts`} hrefLang={lang} lang={lang}>
+          <Link key={lang} to={`/${lang}/posts/`} hrefLang={lang} lang={lang} style={{ textDecoration: 'underline' }}>
             {LANG_NAME[lang]}
           </Link>
         ))}
       </nav>
 
-      <FeaturedPostColumn title='Recent Posts' posts={recentPosts} fill={false} />
+      <Scope />
+      <Built />
 
       {categoryPosts.map(({ title, posts }, i) => (
         <FeaturedPostColumn key={i} title={title} posts={posts} />
@@ -71,6 +71,8 @@ export const pageQuery = graphql`
             category
             tags
             title
+            description
+            cover
             lang
             translationKey
             emoji

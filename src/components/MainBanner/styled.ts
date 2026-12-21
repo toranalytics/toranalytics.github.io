@@ -22,7 +22,7 @@ export const Wrapper = styled.div`
   flex-direction: column;
   justify-content: space-between;
   width: 100%;
-  margin: 130px 0;
+  margin: 64px 0 44px;
   font-family: GmarketSansLight;
 
   .react-rotating-text-cursor {
@@ -31,15 +31,14 @@ export const Wrapper = styled.div`
 
   @media ${MOBILE_MEDIA_QUERY} {
     padding: 0 10px;
-    margin-top: 80px;
-    margin-bottom: 150px;
+    margin: 36px 0 32px;
   }
 
   .gatsby-image-wrapper {
     position: absolute;
     right: 0;
-    top: -120px;
-    width: 170px;
+    top: 0;
+    width: 100px;
     border-radius: 24px;
     overflow: hidden;
     @media ${MOBILE_MEDIA_QUERY} {
@@ -49,11 +48,10 @@ export const Wrapper = styled.div`
 `;
 
 export const IntroWrapper = styled.div`
-  white-space: nowrap;
   display: flex;
   justify-content: space-between;
   position: relative;
-  font-size: 40px;
+  font-size: 32px;
   line-height: 1.2;
 
   @media ${MOBILE_MEDIA_QUERY} {
@@ -80,6 +78,8 @@ export const IntroWrapper = styled.div`
 
 export const Title = styled.h1`
   width: 100%;
+  max-width: 540px;
+  overflow-wrap: anywhere;
   margin: 0;
   font-size: inherit;
   font-weight: normal;
@@ -90,7 +90,7 @@ export const Title = styled.h1`
   }
 
   @media ${MOBILE_MEDIA_QUERY} {
-    font-size: 27px;
+    font-size: clamp(22px, 6vw, 27px);
 
     .react-rotating-text-cursor {
       font-size: 27px;
@@ -99,13 +99,24 @@ export const Title = styled.h1`
   }
 `;
 
+export const Lead = styled.p`
+  max-width: 540px;
+  margin: 14px 0 0;
+  font-size: 16px;
+  line-height: 1.7;
+  color: ${({ theme }) => theme.color.black60};
+`;
+
 export const SocialWrapper = styled.div`
   display: flex;
   flex-direction: column;
+  align-self: flex-end;
+  margin-top: 112px;
   justify-content: space-between;
   align-items: flex-end;
 
   @media ${MOBILE_MEDIA_QUERY} {
+    align-self: flex-start;
     flex-direction: row;
     align-items: flex-start;
     justify-content: flex-start;

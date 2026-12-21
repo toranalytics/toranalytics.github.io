@@ -49,6 +49,7 @@ const PostTemplate: React.FC<PostTemplateProps> = ({ location, data }) => {
       <Seo
         title={`${curPost?.title} | ${strings.siteSuffix}`}
         description={curPost?.description || curPost?.excerpt}
+        cover={curPost.cover}
         path={curPost.slug}
         type='article'
         datePublished={curPost.dateISO}
@@ -126,6 +127,7 @@ export const pageQuery = graphql`
         dateISO: date(formatString: "YYYY-MM-DD")
         title
         description
+        cover
         category
         tags
         emoji

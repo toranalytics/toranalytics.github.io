@@ -7,6 +7,7 @@ import { Lang, LANG_TAG, OG_LOCALE } from '../../i18n';
 
 type SeoProps = {
   description?: string;
+  cover?: string | null;
   title: string;
   /** Page path starting with "/" (used for canonical, og:url and JSON-LD). Omit to skip them. */
   path?: string;
@@ -28,7 +29,7 @@ const clean = (text: string) =>
     .replace(/\s+/g, ' ')
     .trim();
 
-const Seo: React.FC<SeoProps> = ({ description, title, path, type = 'website', datePublished, lang, alternates, defaultAlternate }) => {
+const Seo: React.FC<SeoProps> = ({ description, cover, title, path, type = 'website', datePublished, lang, alternates, defaultAlternate }) => {
   const { site } = useStaticQuery(
     graphql`
       query {
@@ -56,7 +57,7 @@ const Seo: React.FC<SeoProps> = ({ description, title, path, type = 'website', d
   const metaDescription = clean(description || meta.description).slice(0, 300);
   const pageLang: Lang = lang || (meta.language === 'kr' ? 'ko' : (meta.language as Lang)) || 'ko';
   const langTag = LANG_TAG[pageLang] || pageLang;
-  const imageUrl = new URL(meta.ogImage, meta.siteUrl).href;
+  const imageUrl = new URL(cover || meta.ogImage, meta.siteUrl).href;
   const pageUrl = path ? new URL(path, meta.siteUrl).href : undefined;
   const goatcounterCode = meta.analytics?.goatcounterCode;
 
