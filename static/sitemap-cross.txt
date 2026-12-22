@@ -21,6 +21,7 @@ https://toranalytics.github.io/ko/cache-leak/
 https://toranalytics.github.io/ko/posts/
 https://toranalytics.github.io/ko/rules-vs-quotes/
 https://toranalytics.github.io/marketing-report-dashboard/
+https://toranalytics.github.io/naverpay-ad-id-lost/
 https://toranalytics.github.io/off-the-wall/
 https://toranalytics.github.io/otw-failed-attempts/
 https://toranalytics.github.io/otw-naming-pixel-mascot/
@@ -48,4 +49,3 @@ https://toranalytics.github.io/zh/otw-what-it-does/
 https://toranalytics.github.io/zh/pado-focus-timer-buoy/
 https://toranalytics.github.io/zh/posts/
 https://toranalytics.github.io/zh/rules-vs-quotes/
-https://toranalytics.github.io/naverpay-ad-id-lost/

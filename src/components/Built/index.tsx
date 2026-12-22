@@ -96,6 +96,58 @@ const Built: React.FC = () => {
           </S.Body>
         </S.Card>
 
+        <S.Card>
+          <S.Visual
+            src='/img/pado-02/og.jpg'
+            alt='Pado 집중 타이머 화면: 할 일을 고르면 정해 둔 시간 동안 사람이 바다를 헤엄친다.'
+            width='1200'
+            height='628'
+            loading='lazy'
+          />
+          <S.Body>
+            <S.Eyebrow>개인 프로젝트 · App Store · Google Play</S.Eyebrow>
+            <S.TitleBox>
+              <S.NameSerif>Pado</S.NameSerif>
+            </S.TitleBox>
+            <S.What>할 일을 하나 고르면 정해 둔 시간 동안 바다를 헤엄치는 집중 타이머 앱입니다. 시계를 가려도 노란 부표까지 남은 거리로 얼마나 왔는지 보이게 만들었습니다.</S.What>
+            <S.Role>기획과 화면 설계는 혼자 했고, AI 코딩 도구로 구현해 iPhone과 Android에 출시했습니다.</S.Role>
+            <S.Links>
+              <a href='https://apps.apple.com/app/id6761519194' target='_blank' rel='noreferrer'>
+                App Store
+              </a>
+              <a href='https://play.google.com/store/apps/details?id=com.toranalytics.pado' target='_blank' rel='noreferrer'>
+                Google Play
+              </a>
+              <Link to='/pado-focus-timer-buoy/'>만든 과정 글</Link>
+            </S.Links>
+          </S.Body>
+        </S.Card>
+
+        <S.Card>
+          <S.Visual
+            src='/img/dipdesk/cover.jpg'
+            alt='Dipdesk: 맥 키보드와 마우스 하나로 옆에 있는 윈도우 PC를 함께 쓰는 앱.'
+            width='1440'
+            height='900'
+            loading='lazy'
+          />
+          <S.Body>
+            <S.Eyebrow>개인 프로젝트 · Microsoft Store</S.Eyebrow>
+            <S.TitleBox>
+              <S.NameBold>Dipdesk</S.NameBold>
+            </S.TitleBox>
+            <S.What>맥의 키보드 하나와 마우스 하나로 옆에 있는 윈도우 PC까지 번갈아 쓰는 앱입니다. 이전 이름은 Seamdesk입니다.</S.What>
+            <S.Role>기획과 동작 설계는 혼자 했고, AI 코딩 도구로 구현해 Microsoft Store에 출시했습니다.</S.Role>
+            <S.Links>
+              <a href='https://apps.microsoft.com/detail/9NG2LHHN6R28' target='_blank' rel='noreferrer'>
+                Microsoft Store
+              </a>
+              <Link to='/dipdesk/'>드래그 판정 글</Link>
+              <Link to='/dipdesk-pool/'>이름을 바꾼 글</Link>
+            </S.Links>
+          </S.Body>
+        </S.Card>
+
         <S.Card data-span='2' data-row='true'>
           <S.Visual
             src='/img/otw-before-after-ko.png'

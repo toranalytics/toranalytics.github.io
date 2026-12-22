@@ -29,10 +29,13 @@ export type Project = {
   thumbnailUrl: string;
   links: {
     post: string;
-    github: string;
-    googlePlay: string;
-    appStore: string;
-    demo: string;
+    github?: string;
+    googlePlay?: string;
+    appStore?: string;
+    microsoftStore?: string;
+    naming?: string;
+    experiment?: string;
+    demo?: string;
   };
 };
 

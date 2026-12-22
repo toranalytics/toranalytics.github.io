@@ -22,7 +22,7 @@ const Playground: React.FC<PlaygroundProps> = ({ location, data }) => {
   return (
     <Layout location={location}>
       <Seo title='toranalytics | Playground' path='/playground/' />
-      <Title>Enjoying making fun things</Title>
+      <Title>플레이그라운드</Title>
       <ProjectCardsWrapper>
         {projects.map((project, index) => (
           <ProjectCard key={index} project={project} />
@@ -49,6 +49,9 @@ export const pageQuery = graphql`
             demo
             googlePlay
             appStore
+            microsoftStore
+            naming
+            experiment
           }
         }
       }
@@ -63,6 +66,7 @@ const Title = styled.div`
 `;
 
 const ProjectCardsWrapper = styled.div`
+  width: 100%;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   column-gap: 29px;
