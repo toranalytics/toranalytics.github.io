@@ -7,6 +7,7 @@ tags: Pado 인터랙션디자인 애니메이션 UX
 description: '수영하는 사람의 뒤를 따라가도록 화면을 만들었다. 남은 시간 4분 44초를 손으로 가리니, 이제 막 출발한 건지 거의 다 온 건지 알 수 없었다. 지도에서는 제자리에 있어야 하고 수영할 때는 화면 밖에 있어도 보여야 하는 부표를 어떻게 그렸는지 정리했다.'
 lang: ko
 translationKey: pado-focus-timer-buoy
+cover: /img/pado-02/og.jpg
 ---
 
 일정 관리 앱 Pado에서 할 일을 하나 고르면 정해 둔 시간 동안 바다를 헤엄친다. 개발 중인 화면을 보다가 남은 시간 4분 44초를 손으로 가려 봤다. 오리발이 움직이고 물고기 떼가 지나가는데 이 사람이 이제 막 출발한 건지, 거의 다 온 건지 알 수가 없었다.
@@ -54,3 +55,11 @@ translationKey: pado-focus-timer-buoy
 [5분 코스 영상 열기](/img/pado-02/swim.mp4) · 개발 중인 화면을 녹화했다. 중간 구간은 건너뛰었다.
 
 이번에 확인한 건 화면을 멈췄을 때도 헤엄치는 자세가 보이고, 출발 직후와 도착 직전의 부표를 구분할 수 있다는 데까지다. 처음 쓰는 사람도 이 차이를 읽는지는 아직 모른다. 다음에 이 화면을 보여 줄 때는 부표 얘기를 먼저 하지 않고, 시계를 가린 두 장 중 어느 쪽이 먼저였을지 물어보고 싶다.
+
+## Pado로 5분만 집중해 보기
+
+미뤄 둔 일이 있다면 ‘보고서 제목 한 줄 쓰기’처럼 지금 할 수 있는 만큼만 적고 5분 타이머를 켜 보세요. 이 글에 나온 수영 화면은 1.7.11 버전부터 볼 수 있습니다.
+
+[iPhone · App Store에서 받기](https://apps.apple.com/app/apple-store/id6761519194?pt=128733673&ct=github_ko_20261218&mt=8)
+
+[Android · Google Play에서 받기](https://play.google.com/store/apps/details?id=com.toranalytics.pado&utm_source=github&utm_medium=blog&utm_campaign=github_ko_20261218&referrer=utm_source%3Dgithub%26utm_medium%3Dblog%26utm_campaign%3Dgithub_ko_20261218)

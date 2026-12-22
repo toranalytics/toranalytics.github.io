@@ -7,6 +7,32 @@ export const PostContent = styled.div`
   width: 100%;
   min-width: 0;
   margin-bottom: 30px;
+
+  .markdown a[href^='https://apps.apple.com/app/apple-store/id6761519194?'],
+  .markdown a[href^='https://play.google.com/store/apps/details?id=com.toranalytics.pado&'] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    max-width: 380px;
+    min-height: 48px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    background: #095568;
+    color: #f1fffc;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+
+    &:hover {
+      background: #073e50;
+    }
+
+    &:focus-visible {
+      outline: 3px solid #228b98;
+      outline-offset: 3px;
+    }
+  }
 `;
 
 export const RelatedPosts = styled.section`
