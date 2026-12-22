@@ -7,13 +7,12 @@ export const Wrapper = styled.div`
   flex-direction: column;
   border-radius: 24px;
   background-color: ${({ theme }) => theme.color.gray10};
-  width: 381px;
-  height: 317px;
+  width: 100%;
+  min-width: 0;
+  line-height: 1.5;
 
   @media ${MOBILE_MEDIA_QUERY} {
     border-radius: 20px;
-    width: 300px;
-    height: 250px;
   }
 `;
 
@@ -27,9 +26,11 @@ export const ImageSection = styled.div`
   isolation: isolate;
   border-radius: 24px 24px 0 0;
   width: 100%;
-  height: 216px;
-  @media ${MOBILE_MEDIA_QUERY} {
-    height: 188.74px;
+  aspect-ratio: 16 / 9;
+  > * {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
   }
 `;
 
@@ -59,13 +60,15 @@ export const Description = styled.div`
 
 export const ProjectLinkList = styled.div`
   display: flex;
-  margin-left: auto;
-  gap: 10px;
-  margin-top: 5px;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin-top: 12px;
 `;
 
 export const ProjectLink = styled.a`
-  font-size: 12px;
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
   ${({ theme }) => hoverUnderline(theme)};
 `;
 

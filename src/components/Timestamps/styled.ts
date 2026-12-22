@@ -55,7 +55,8 @@ export const Timestamp = styled.div`
 export const Date = styled.div`
   margin-left: 5px;
   margin-right: 5px;
-  width: 200px;
+  flex-shrink: 0;
+  width: 150px;
   color: ${({ theme }) => theme.color.gray80};
   align-self: center;
 
@@ -103,6 +104,8 @@ export const TitleKr = styled.div`
 
 export const Info = styled.div`
   margin-top: 5px;
+  white-space: normal;
+  line-height: 150%;
   @media ${MOBILE_MEDIA_QUERY} {
     font-size: 10px;
     margin-top: 3px;
