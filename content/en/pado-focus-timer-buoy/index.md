@@ -38,7 +38,7 @@ So I left the route calculation alone and changed only where and how large the b
 
 What I cared about most was the one frame where the two positions meet. Even if the positions line up, a buoy that was drawn small a moment earlier would suddenly pop to full size. So I tested position and size together.
 
-- On the map, an off-screen coordinate keeps its position and size unchanged.
+- On the map, passing an off-screen coordinate leaves the position and size unchanged.
 - While swimming, a near buoy is larger than a far buoy drawn at the same height.
 - One pixel outside the boundary, the size is above 99.9% of the original. Once inside, the coordinates and size are the original values.
 

@@ -13,6 +13,7 @@ https://toranalytics.github.io/en/off-the-wall/
 https://toranalytics.github.io/en/otw-failed-attempts/
 https://toranalytics.github.io/en/otw-naming-pixel-mascot/
 https://toranalytics.github.io/en/otw-what-it-does/
+https://toranalytics.github.io/en/pado-focus-timer-buoy/
 https://toranalytics.github.io/en/posts/
 https://toranalytics.github.io/human-review-in-automation/
 https://toranalytics.github.io/ko/cache-leak/
@@ -43,6 +44,7 @@ https://toranalytics.github.io/zh/off-the-wall/
 https://toranalytics.github.io/zh/otw-failed-attempts/
 https://toranalytics.github.io/zh/otw-naming-pixel-mascot/
 https://toranalytics.github.io/zh/otw-what-it-does/
+https://toranalytics.github.io/zh/pado-focus-timer-buoy/
 https://toranalytics.github.io/zh/posts/
 https://toranalytics.github.io/zh/rules-vs-quotes/
 https://toranalytics.github.io/naverpay-ad-id-lost/
