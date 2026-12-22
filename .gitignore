@@ -67,3 +67,6 @@ yarn-error.log
 .pnp.js
 # Yarn Integrity file
 .yarn-integrity
+
+# 비공개 포트폴리오는 portfolio-private 저장소에서 배포 때 복사
+static/p/

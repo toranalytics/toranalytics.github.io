@@ -15,6 +15,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # 채용 전달용 포트폴리오는 비공개 저장소에 두고 배포 때만 static/p/ 로 복사한다(공개 저장소에 파일을 남기지 않음).
+      - uses: actions/checkout@v4
+        with:
+          repository: toranalytics/portfolio-private
+          ssh-key: ${{ secrets.PORTFOLIO_DEPLOY_KEY }}
+          path: _private
+      - name: Copy private portfolio into static
+        run: |
+          mkdir -p static/p
+          cp -R _private/p/. static/p/
+          rm -rf _private
+          test -n "$(ls static/p)"
       - uses: actions/setup-node@v4
         with:
           node-version: 18
