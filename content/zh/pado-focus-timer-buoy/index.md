@@ -62,6 +62,4 @@ cover: /img/pado-02/og.jpg
 
 如果有一直拖着没做的事，就像“写一行报告标题”那样，只写下现在能做的那一小步，然后开一个 5 分钟的计时器。文中的游泳画面从 1.7.11 版开始提供。
 
-[iPhone · 在 App Store 下载](https://apps.apple.com/app/apple-store/id6761519194?pt=128733673&ct=github_zh_20261222&mt=8)
-
-[Android · 在 Google Play 下载](https://play.google.com/store/apps/details?id=com.toranalytics.pado&utm_source=github&utm_medium=blog&utm_campaign=github_zh_20261222&referrer=utm_source%3Dgithub%26utm_medium%3Dblog%26utm_campaign%3Dgithub_zh_20261222)
+[下载 Pado · iPhone 和 Android 都用这个链接](https://padoapp.toranalytics.workers.dev/github_zh)

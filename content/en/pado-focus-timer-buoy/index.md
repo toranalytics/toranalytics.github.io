@@ -62,6 +62,4 @@ What I confirmed this time is that the swimming pose still reads when the screen
 
 If there is something you have been putting off, write down only the part you can do right now, like "write a one-line title for the report", and start a 5-minute timer. The swimming screen in this post is available from version 1.7.11.
 
-[iPhone · Download on the App Store](https://apps.apple.com/app/apple-store/id6761519194?pt=128733673&ct=github_en_20261222&mt=8)
-
-[Android · Get it on Google Play](https://play.google.com/store/apps/details?id=com.toranalytics.pado&utm_source=github&utm_medium=blog&utm_campaign=github_en_20261222&referrer=utm_source%3Dgithub%26utm_medium%3Dblog%26utm_campaign%3Dgithub_en_20261222)
+[Get Pado · one link for iPhone and Android](https://padoapp.toranalytics.workers.dev/github_en)

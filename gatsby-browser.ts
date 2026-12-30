@@ -9,11 +9,12 @@ export const onClientEntry = () => {
     const url = new URL(link.href);
     const ios = url.origin === 'https://apps.apple.com' && url.pathname.endsWith('/id6761519194');
     const android = url.origin === 'https://play.google.com' && url.searchParams.get('id') === 'com.toranalytics.pado';
-    if (!ios && !android) return;
+    const smart = url.origin === 'https://padoapp.toranalytics.workers.dev';
+    if (!ios && !android && !smart) return;
     const { gtag } = window as Window & { gtag?: (...args: unknown[]) => void };
     gtag?.('event', 'pado_store_click', {
-      store: ios ? 'app_store' : 'google_play',
-      campaign_id: url.searchParams.get(ios ? 'ct' : 'utm_campaign'),
+      store: smart ? 'smart_link' : ios ? 'app_store' : 'google_play',
+      campaign_id: smart ? url.pathname.slice(1) : url.searchParams.get(ios ? 'ct' : 'utm_campaign'),
       transport_type: 'beacon',
     });
   });

@@ -60,6 +60,4 @@ cover: /img/pado-02/og.jpg
 
 미뤄 둔 일이 있다면 ‘보고서 제목 한 줄 쓰기’처럼 지금 할 수 있는 만큼만 적고 5분 타이머를 켜 보세요. 이 글에 나온 수영 화면은 1.7.11 버전부터 볼 수 있습니다.
 
-[iPhone · App Store에서 받기](https://apps.apple.com/app/apple-store/id6761519194?pt=128733673&ct=github_ko_20261218&mt=8)
-
-[Android · Google Play에서 받기](https://play.google.com/store/apps/details?id=com.toranalytics.pado&utm_source=github&utm_medium=blog&utm_campaign=github_ko_20261218&referrer=utm_source%3Dgithub%26utm_medium%3Dblog%26utm_campaign%3Dgithub_ko_20261218)
+[앱 받기 · 아이폰·안드로이드 공용 링크](https://padoapp.toranalytics.workers.dev/github_ko)
