@@ -112,11 +112,8 @@ const Built: React.FC = () => {
             <S.What>할 일을 하나 고르면 정해 둔 시간 동안 바다를 헤엄치는 집중 타이머 앱입니다. 시계를 가려도 노란 부표까지 남은 거리로 얼마나 왔는지 보이게 만들었습니다.</S.What>
             <S.Role>기획과 화면 설계는 혼자 했고, AI 코딩 도구로 구현해 iPhone과 Android에 출시했습니다.</S.Role>
             <S.Links>
-              <a href='https://apps.apple.com/app/id6761519194' target='_blank' rel='noreferrer'>
-                App Store
-              </a>
-              <a href='https://play.google.com/store/apps/details?id=com.toranalytics.pado' target='_blank' rel='noreferrer'>
-                Google Play
+              <a href='https://padoapp.toranalytics.workers.dev/github_home' target='_blank' rel='noreferrer'>
+                앱 받기
               </a>
               <Link to='/pado-focus-timer-buoy/'>만든 과정 글</Link>
             </S.Links>

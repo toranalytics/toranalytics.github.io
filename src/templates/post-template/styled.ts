@@ -8,8 +8,7 @@ export const PostContent = styled.div`
   min-width: 0;
   margin-bottom: 30px;
 
-  .markdown a[href^='https://apps.apple.com/app/apple-store/id6761519194?'],
-  .markdown a[href^='https://play.google.com/store/apps/details?id=com.toranalytics.pado&'] {
+  .markdown a[href^='https://padoapp.toranalytics.workers.dev/'] {
     display: flex;
     align-items: center;
     justify-content: center;
